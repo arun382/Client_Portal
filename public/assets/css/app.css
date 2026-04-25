@@ -1,0 +1,67 @@
+:root {
+    --portal-border: #d7dde6;
+    --portal-bg: #f6f8fb;
+    --portal-text: #243244;
+}
+
+body {
+    background: var(--portal-bg);
+    color: var(--portal-text);
+}
+
+main {
+    padding: 28px 0 44px;
+}
+
+.brand-logo {
+    font-size: 1.35rem !important;
+    font-weight: 600;
+}
+
+.page-title {
+    margin: 0 0 24px;
+    font-size: 2rem;
+}
+
+.portal-card {
+    border: 1px solid var(--portal-border);
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+.portal-card .card-content {
+    min-height: 120px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+.badge-status {
+    border-radius: 999px;
+    color: #fff;
+    display: inline-block;
+    font-size: .8rem;
+    padding: 3px 10px;
+    text-transform: capitalize;
+}
+
+.status-paid { background: #2e7d32; }
+.status-unpaid { background: #1565c0; }
+.status-overdue { background: #c62828; }
+
+.auth-shell {
+    min-height: 76vh;
+    display: flex;
+    align-items: center;
+}
+
+.helper-copy {
+    color: #5f6b7a;
+    font-size: .92rem;
+}
+
+textarea.materialize-textarea {
+    min-height: 120px;
+}
+
